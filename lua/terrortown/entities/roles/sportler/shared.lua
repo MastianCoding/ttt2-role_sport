@@ -5,7 +5,7 @@ if SERVER then
 end
 
 function ROLE:PreInitialize()
-	self.color = Color(80, 140, 90, 255)
+	self.color = Color(220, 180, 0, 255)
 
 	self.abbr = "sport"
 	self.score.killsMultiplier = 2
